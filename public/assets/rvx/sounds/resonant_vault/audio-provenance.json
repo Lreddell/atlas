@@ -748,9 +748,9 @@
       "frameCount": 9216000,
       "sampleRate": 48000,
       "channels": 2,
-      "integratedLufs": -19.6,
-      "truePeakDb": -5.0,
-      "sha256": "9948c3a956dacf15fb2947951412cb70c109465313dbe06703ad1031ed21ad2b"
+      "integratedLufs": -14.0,
+      "truePeakDb": -1.3,
+      "sha256": "b3e748ed349d919e11658b152cbdd5f2d2968da433fb2e4a3c41b98e0af1f920"
     },
     "three_wings": {
       "sourceKind": "licensed_music",
@@ -770,9 +770,9 @@
       "frameCount": 6248135,
       "sampleRate": 48000,
       "channels": 2,
-      "integratedLufs": -16.3,
-      "truePeakDb": -3.6,
-      "sha256": "878a028a4faa5a7f7d4ea5e51dee3f9465f85347d8e66233a6c99f74dd029b74"
+      "integratedLufs": -14.0,
+      "truePeakDb": -1.5,
+      "sha256": "3272be036a59008bd2410df1553488cb455173a2dd05d2fb7d2552958e81eb02"
     },
     "bell_titan": {
       "sourceKind": "licensed_music",
@@ -789,9 +789,9 @@
       "frameCount": 9525454,
       "sampleRate": 48000,
       "channels": 2,
-      "integratedLufs": -13.4,
-      "truePeakDb": -1.4,
-      "sha256": "d6def4cfa0fde327007d15a811e608d17ffcb2fec8b942993f2fb81306189753",
+      "integratedLufs": -14.0,
+      "truePeakDb": -1.9,
+      "sha256": "758eacfcff00ef36c05d1b3fbc946e87faa3fd77ba3940d0f2f4fd6d08866b9a",
       "bars": 124,
       "key": "D minor"
     },
@@ -813,9 +813,9 @@
       "frameCount": 5266286,
       "sampleRate": 48000,
       "channels": 2,
-      "integratedLufs": -15.3,
-      "truePeakDb": -2.9,
-      "sha256": "df58d36375d58acf50da0a2d8bb40294fdb3e590791d6791194ca77c0bf27ff0"
+      "integratedLufs": -14.0,
+      "truePeakDb": -1.7,
+      "sha256": "80a2ed6ab9190a213ff40fdb8fe8ba02ced6f4a2c0bacf0a7f776263e6f301c2"
     }
   }
 }
