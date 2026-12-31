@@ -34,6 +34,23 @@ Pixelify Sans is Copyright 2021 The Pixelify Sans Project Authors
 
 The license text ships with builds as `public/assets/fonts/PixelifySans-OFL.txt`.
 
+## Orchestral music samples
+
+The orchestral versions of the Atlas soundtrack in `public/assets/rvx/sounds/music/` are performed with recorded instrument samples from these sources:
+
+- **VSCO 2 Community Edition** and **Versilian Community Sample Library (VCSL)** by Versilian Studios, CC0
+  (https://github.com/sgossner/VSCO-2-CE, https://github.com/sgossner/VCSL).
+- **University of Iowa Musical Instrument Samples**, cello, Lawrence Fritts, 2012, free to use without restriction
+  (https://theremin.music.uiowa.edu/MIS.html).
+- **Choir samples** derived from **VocalSet** by Wilkins, Seetharaman, Wahl and Pardo (2018), licensed under
+  **CC BY 4.0** (https://doi.org/10.5281/zenodo.1442513, https://creativecommons.org/licenses/by/4.0/), prepared as the
+  epic-choir bank by thepok (https://github.com/thepok/epic-choir). Vowel samples were selected and changed in pitch,
+  level, timbre and space.
+- **Surge XT** sounds and **Dragonfly Reverb** were used for some timbres and rooms
+  (https://surge-synthesizer.github.io/, https://michaelwillis.github.io/dragonfly-reverb/).
+
+The CC BY 4.0 credit for the choir must stay with the music when Atlas is redistributed.
+
 ## Adding more notices
 
 If additional third-party fonts, audio, textures, models, code, or other materials are added to Atlas in the future, they should be listed in this file along with their source and license terms.
